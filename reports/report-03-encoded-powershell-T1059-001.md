@@ -1,6 +1,6 @@
 # Incident report: Encoded PowerShell command (T1059.001)
 
-**Date:** 2026-11-23 (lab time)   **Analyst:** [TODO: your name]   **Severity:** High (simulated; common attacker obfuscation)
+**Date:** 2026-11-23 (lab time)  **Severity:** High (simulated; common attacker obfuscation)
 
 ## Summary
 
