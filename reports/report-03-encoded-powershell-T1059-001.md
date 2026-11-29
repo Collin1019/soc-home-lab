@@ -22,7 +22,7 @@
 
 
 ![Rule 92027 alert](../screenshots/t1059-rule-100101-alert.png)
-![Rule 100101 alert](../screenshots/t1059-rule-100101-alert.png)
+![Rule 100101 alert](../screenshots/t1059-rule-92027-alert.png)
 
 ## MITRE ATT&CK mapping
 
