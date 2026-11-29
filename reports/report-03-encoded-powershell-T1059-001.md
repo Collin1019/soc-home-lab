@@ -21,8 +21,6 @@
 - The alert's `rule.groups` showed `sysmon_eid1_detections`, a built-in group. I recorded the rule ID from the alert (92027).
 
 
-![Lab architecture](screenshots/architecture.png)
-
   ![Rule 92027 alert](screenshots/t1059-rule-92027-alert.png)
   ![Rule 100101 alert](screenshots/t1059-rule-100101-alert.png)
 
