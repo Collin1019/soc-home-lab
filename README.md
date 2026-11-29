@@ -2,7 +2,7 @@
 
 A free, isolated home lab I built to practice the SOC analyst workflow: generate attacker behavior, find the evidence in a SIEM, spot detection gaps, write detection rules, and document the investigation.
 
-**Status:** core lab complete, 3 techniques investigated. [TODO: update as you add more]
+
 
 ## Architecture
 
