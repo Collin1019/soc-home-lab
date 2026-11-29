@@ -42,7 +42,7 @@ A free, isolated home lab I built to practice the SOC analyst workflow: generate
 | --- | --- | --- | --- |
 | 1 | T1053.005 Scheduled Task | [report-01-scheduled-task-T1053-005.md](report-01-scheduled-task-T1053-005.md) | Detection gap found and closed with custom rule 100100 |
 | 2 | T1136.001 Create Local Account | [report-02-local-account-T1136-001.md](report-02-local-account-T1136-001.md) | Detected by default Windows event; custom rule 100102 drafted |
-| 3 | T1059.001 Encoded PowerShell | [report-03-encoded-powershell-T1059-001.md](reports/report-3) | Built-in rule 92027 alerted; custom rule 100101 needed to chain under it |
+| 3 | T1059.001 Encoded PowerShell | [report-03-encoded-powershell-T1059-001.md](reports/report-03-encoded-powershell-T1059-001.md) | Built-in rule 92027 alerted; custom rule 100101 needed to chain under it |
 
 ## Custom detections
 
