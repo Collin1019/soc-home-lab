@@ -1,0 +1,57 @@
+<!--
+  Custom Wazuh detection rules for the SOC home lab.
+  Location on the Wazuh server: /var/ossec/etc/rules/local_rules.xml
+  After editing:
+    sudo /var/ossec/bin/wazuh-analysisd -t        (no output = syntax OK)
+    sudo systemctl restart wazuh-manager
+  Rule IDs 100000+ are reserved for custom rules.
+-->
+<group name="local,sysmon,lab,">
+
+  <!--
+    100100: Scheduled task created with schtasks (MITRE T1053.005)
+    Matches Sysmon Event 1 whose command line contains "schtasks ... /create".
+    The stored command line has a backslash before the closing quote
+    (schtasks.exe\" /create ...), so the pattern uses \S* instead of matching the quote.
+    Tested: fired after re-running `schtasks /create /tn LabTask /tr notepad.exe /sc daily /f`.
+  -->
+  <rule id="100100" level="10">
+    <if_group>sysmon_event1</if_group>
+    <field name="win.eventdata.commandLine" type="pcre2">(?i)schtasks\S*\s+/create\s</field>
+    <description>Lab: scheduled task created with schtasks on $(win.system.computer)</description>
+    <mitre>
+      <id>T1053.005</id>
+    </mitre>
+  </rule>
+
+  <!--
+    100101: PowerShell with an encoded command (MITRE T1059.001)
+    Chained under built-in rule 92027, because 92027 matches the same event first
+    and a rule under the plain group would never be evaluated.
+    Test: powershell -enc dwBoAG8AYQBtAGkA   (decodes to "whoami")
+    [TODO: confirm it fired]
+  -->
+  <rule id="100101" level="12">
+    <if_sid>92027</if_sid>
+    <field name="win.eventdata.commandLine" type="pcre2">(?i)powershell\S*\s+-(e|ec|enc|encodedcommand)\s</field>
+    <description>Lab: PowerShell started with an encoded command on $(win.system.computer)</description>
+    <mitre>
+      <id>T1059.001</id>
+    </mitre>
+  </rule>
+
+  <!--
+    100102: Local account created with net.exe (MITRE T1136.001)
+    Test: net user labtest2 "Lab-Test-123!" /add
+    [TODO: confirm it fired; if a built-in rule matches first, chain it with if_sid]
+  -->
+  <rule id="100102" level="10">
+    <if_group>sysmon_event1</if_group>
+    <field name="win.eventdata.commandLine" type="pcre2">(?i)net1?\S*\s+user\s.*\s/add</field>
+    <description>Lab: local user account created with net.exe on $(win.system.computer)</description>
+    <mitre>
+      <id>T1136.001</id>
+    </mitre>
+  </rule>
+
+</group>
