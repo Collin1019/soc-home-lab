@@ -15,7 +15,7 @@ A free, isolated home lab I built to practice the SOC analyst workflow: generate
 - Each VM has two adapters: **host-only** (192.168.56.0/24, private lab traffic) and **NAT** (internet for installs, switched off during testing).
 - Agent logs travel from the Windows VM to the Wazuh server over the host-only network.
 
-[TODO: add the architecture diagram image here, for example `![Lab architecture](screenshots/architecture.png)`]
+![Lab architecture](screenshots/architecture.png)
 
 ## Tools and versions
 
