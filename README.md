@@ -21,12 +21,12 @@ A free, isolated home lab I built to practice the SOC analyst workflow: generate
 
 | Tool | Version | Purpose |
 | --- | --- | --- |
-| VirtualBox | 7.2.x [TODO: exact version] | Hypervisor |
-| Ubuntu Server | [TODO: exact version, e.g. 24.04 LTS] | Wazuh host |
-| Wazuh (all-in-one) | 4.14.x [TODO: exact version] | SIEM and endpoint monitoring |
+| VirtualBox | 7.2.14 | Hypervisor |
+| Ubuntu Server | 25.04 | Wazuh host |
+| Wazuh (all-in-one) | 4.14.9 | SIEM and endpoint monitoring |
 | Windows Server 2022 Evaluation | Desktop Experience | Victim endpoint |
-| Sysmon + sysmon-modular config | [TODO: version] | Detailed endpoint telemetry tagged with MITRE ATT&CK IDs |
-| Atomic Red Team (Invoke-AtomicRedTeam) | [TODO: version or date installed] | Attack simulation |
+| Sysmon + sysmon-modular config | v15.22 | Detailed endpoint telemetry tagged with MITRE ATT&CK IDs |
+| Atomic Red Team (Invoke-AtomicRedTeam) | 2.1.0 | Attack simulation |
 
 ## What I built
 
