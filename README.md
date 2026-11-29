@@ -46,7 +46,7 @@ A free, isolated home lab I built to practice the SOC analyst workflow: generate
 
 ## Custom detections
 
-See [lab-detection-rules.xml](lab-detection-rules.xml).
+See [lab-detection-rules.xml](detections/lab-detection-rules.xml).
 
 | Rule ID | Technique | What it detects |
 | --- | --- | --- |
