@@ -12,7 +12,7 @@
 | --- | --- | --- |
 | 21:51:46 | `powershell -enc dwBoAG8AYQBtAGkA` executed | Sysmon Event 1 |
 | 21:51:46 | Wazuh built-in alert for the event | rule.id 92027, groups `sysmon`, `sysmon_eid1_detections`, `windows` |
-| 22:02:33.102 | Custom rule 100101 fired after chaining under 92027 [TODO: confirm] | Wazuh alert, rule.id 100101 |
+| 22:02:33 | Custom rule 100101 fired after chaining under 92027 [TODO: confirm] | Wazuh alert, rule.id 100101 |
 
 ## Evidence
 
